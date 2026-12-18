@@ -13,7 +13,7 @@
 
 Plataforma web **ERP / POS multi-tienda y multi-sucursal** orientada a comercios minoristas, mayoristas y talleres de servicio técnico. Centraliza la operación comercial, financiera, tributaria y administrativa en una arquitectura desacoplada con aislamiento de datos por tienda (*tenant*), facturación electrónica conforme a los esquemas oficiales de Ecuador (**SRI**) y despliegue automatizado hacia producción.
 
-* **Periodo:** 2026 (confirmar mes/año exactos si aplica en la entrega).
+
 * **Problema resuelto:** Unificar ventas de mostrador, control de inventario/kardex por sucursal, cuentas por cobrar y pagar, turnos de caja, tickets de reparación y emisión de comprobantes electrónicos en un solo sistema trazable, evitando descuadres de stock, duplicidad de documentos fiscales y reprocesos contables.
 * **Alcance técnico:** API REST en **.NET 8** bajo **Clean Architecture + CQRS (`MediatR`)**, persistencia multi-tenant en **SQL Server** con **EF Core 9**, firma digital **XAdES-BES** y generación de RIDE en PDF, aplicación web empresarial en **Angular 19.2 + PrimeNG 19**, tareas automáticas en segundo plano y pipeline **CI/CD con GitHub Actions** hacia VPS Linux (`systemd`).
 
